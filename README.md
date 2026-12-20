@@ -1,11 +1,20 @@
 ﻿# Character Manager — TP5
+
 **Sprint #2 — CharacterManager, Analytics & Object Reference**
 
 **Universitas Prima Indonesia (UNPRI)**
 
+## Identitas Mahasiswa
+
+- **Nama:** M Aldafa Saf Ramadhan
+- **NIM:** 253303621214
+- **Mata Kuliah:** Java Visual
+- **Tugas:** TP5 / AP6
+- **Dosen:** Dr. Evta Indra
+
 ## Deskripsi
 
-TP5 merupakan pengembangan aplikasi Character Manager dengan menerapkan pengelolaan objek dan koleksi data karakter menggunakan Java.
+TP5 merupakan pengembangan aplikasi Character Manager dengan menerapkan pengelolaan objek dan koleksi data karakter menggunakan bahasa pemrograman Java.
 
 ## Implementasi
 
@@ -17,6 +26,14 @@ TP5 merupakan pengembangan aplikasi Character Manager dengan menerapkan pengelol
 6. Menampilkan seluruh karakter menggunakan `getAllCharacters()`.
 7. Implementasi `equals()` untuk membandingkan nama karakter.
 8. Mencegah penambahan karakter dengan nama duplikat.
+9. Mengembalikan salinan daftar karakter agar data asli terlindungi.
+10. Menghitung rata-rata level menggunakan `getAverageLevel()`.
+11. Mencari karakter berdasarkan tipe menggunakan `findByType()`.
+12. Mencari karakter dengan attack tertinggi menggunakan `findStrongest()`.
+
+## Dokumentasi Javadoc
+
+Class `CharacterManager` telah dilengkapi dokumentasi Javadoc yang menjelaskan fungsi class, constructor, atribut, parameter, dan nilai kembali setiap method.
 
 ## Screenshot Pengujian
 
@@ -30,11 +47,14 @@ TP5 merupakan pengembangan aplikasi Character Manager dengan menerapkan pengelol
 
 ## Teknologi
 
-- Java
+- Java JDK 21
 - Object-Oriented Programming (OOP)
 - ArrayList
 - Visual Studio Code
+- Git dan GitHub
 
----
+## Dokumentasi Laporan TP5
+![alt text](Screenshot/output_tp5_analisis.png.png)
+![alt text](Screenshot/output_tp5_crud.png.png)
 
-**Universitas Prima Indonesia (UNPRI)**
+**Link Google Docs:** (https://docs.google.com/document/d/1DNUl1mW9UNjc0GGdZDbO-R_eQQy6s3FHRZ1pnD_Ppyk/edit?usp=sharing)
