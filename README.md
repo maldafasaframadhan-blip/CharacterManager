@@ -2,29 +2,63 @@
 
 Repository tugas mata kuliah Pemrograman Java – Universitas Prima Indonesia (UNPRI).
 
+## Identitas Mahasiswa
+- **Nama:** M Aldafa Saf Ramadhan
+- **NIM:** 253303621214
+- **Mata Kuliah:** Java Visual
+- **Kode Mata Kuliah:** SIH-6406
+- **Tugas:** TP3 / AP3
+- **Dosen:** Dr. Evta Indra
+
 ## TP3 – Character Manager Sprint #1
-### Build, Extend & Analyze Class Skeleton
 
 ### Deskripsi
-TP3 merupakan tahap awal pengembangan aplikasi Character Manager dengan membangun struktur dasar class menggunakan konsep Object-Oriented Programming (OOP).
+Aplikasi Character Manager dibuat menggunakan bahasa pemrograman Java dengan menerapkan konsep Object-Oriented Programming (OOP).
 
 ### Implementasi
-- Membuat package com.unpri.charactermanager.model.
-- Membuat enum CharacterType.
-- Membuat class Character.
+- Membuat package `com.unpri.charactermanager.model`.
+- Membuat enum `CharacterType`.
+- Membuat class `Character`.
 - Mengimplementasikan dua constructor.
+- Menggunakan encapsulation.
 - Membuat getter dan setter.
-- Mengimplementasikan method toString().
-- Menguji class melalui Main.java.
+- Mengimplementasikan `toString()`.
+- Menambahkan atribut mana dan validasi mana negatif.
+- Mengimplementasikan `isAlive()`.
+- Menguji program melalui `Main.java`.
 
 ### Teknologi
-- Java
+- Java JDK 21
 - Visual Studio Code
 - GitHub
 
 ### Struktur Folder
-- src/ – Source code program Java.
-- Screenshot/ – Dokumentasi hasil pengujian TP3.
+```text
+CharacterManager/
+├── README.md
+├── Screenshot/
+│   └── output_tp3.png.png
+└── src/
+    └── com/
+        └── unpri/
+            └── charactermanager/
+                ├── Main.java
+                ├── README.md
+                └── model/
+                    ├── Character.java
+                    └── CharacterType.java
+```
 
-### Dokumentasi Pengujian
-Screenshot hasil pengerjaan TP3 tersedia di folder Screenshot.
+### Pengujian
+Program berhasil dikompilasi dan dijalankan. Pengujian meliputi:
+- Menampilkan karakter.
+- Constructor pertama dan kedua.
+- Level Up.
+- Pengaturan mana.
+- Status hidup karakter.
+- Validasi mana negatif.
+
+Screenshot: `Screenshot/output_tp3.png.png`
+
+### Dokumentasi Analisis TP3
+[Laporan TP3 – Character Manager](https://docs.google.com/document/d/1hNwXGlAxFJk_DH46aXZ7AdhRwSnUk3j8FTLrIsumdxo/edit?usp=sharing)
