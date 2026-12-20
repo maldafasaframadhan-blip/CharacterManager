@@ -1,55 +1,112 @@
-﻿## TP10 â€“ Character Manager Sprint #4: Theming, Properti Komponen & Analisis MVC
+﻿# CHARACTER MANAGER – TP10
 
-### A. Deskripsi
+## Sprint #4 – Theming, Component Properties, dan Analisis MVC
 
-Pada TP10 ini, aplikasi Character Manager dikembangkan dengan menerapkan sistem tema menggunakan class `AppTheme`. Pengembangan berfokus pada pengaturan warna, font, border, serta tampilan kartu karakter berdasarkan role. Selain itu, aplikasi dilengkapi dengan penanda khusus untuk karakter yang memiliki level 5 atau lebih.
+### A. Identitas Mahasiswa
 
-### B. Implementasi Fitur
+- **Nama:** M Aldafa Saf Ramadhan
+- **NIM:** 253303621214
+- **Mata Kuliah:** Java Visual
+- **Dosen Pengampu:** Dr. Evta Indra
+- **Universitas:** Universitas Prima Indonesia (UNPRI)
 
-Fitur yang diterapkan pada Sprint 4:
+### B. Deskripsi Tugas
 
-1. **AppTheme** â€“ Mengatur warna, font, dan border aplikasi dalam satu class.
-2. **Role-Based Color** â€“ Setiap karakter memiliki warna kartu berdasarkan role, seperti WARRIOR, ARCHER, dan MAGE.
-3. **High-Level Highlight** â€“ Karakter dengan level minimal 5 ditampilkan menggunakan tulisan tebal berwarna emas.
-4. **Dynamic Character Data** â€“ Data karakter ditampilkan secara dinamis menggunakan perulangan.
-5. **Component Properties** â€“ Menambahkan tooltip pada kartu karakter dan label nama untuk memberikan informasi tambahan ketika kursor diarahkan ke komponen.
+TP10 merupakan pengembangan aplikasi Character Manager pada Sprint #4. Pada tahap ini, aplikasi dikembangkan dengan menerapkan pengaturan tema menggunakan class `AppTheme`, pengaturan warna dan font, border komponen, serta properti tambahan pada komponen Java Swing.
 
-### C. Screenshot Sebelum dan Sesudah
+Pengembangan ini bertujuan menghasilkan tampilan aplikasi yang lebih konsisten, terstruktur, dan informatif dengan tetap mempertahankan konsep Object-Oriented Programming (OOP) dan Model-View-Controller (MVC).
 
-**1. Tampilan Sebelum Perubahan (Sprint 3 / v0.3)**
+### C. Implementasi TP10
 
-![TP10 Sebelum](<Screenshot/output_tp10_sebelum.png - Salin.png>)
+Berikut implementasi yang diterapkan dalam aplikasi Character Manager:
 
-**2. Tampilan Setelah Perubahan (Sprint 4 / v0.4)**
+1. **AppTheme**
 
-![TP10 Sesudah](Screenshot/output_tp10_sesudah.png.png)
+   Membuat class `AppTheme` pada package View sebagai pusat pengaturan tema aplikasi.
 
-### D. Analisis Implementasi
+2. **Pengaturan Warna**
 
-**1. Pemisahan Theme ke AppTheme**
+   Menyediakan beberapa pilihan warna untuk membedakan tampilan kartu karakter berdasarkan jenis karakter atau role.
 
-Pengaturan warna, font, dan border diletakkan di class `AppTheme` agar pengelolaan tampilan aplikasi lebih terpusat. Dengan demikian, perubahan desain dapat dilakukan tanpa mengubah class Model. Hal ini juga membantu menjaga pemisahan tanggung jawab antara Model dan View dalam konsep MVC.
+3. **Pengaturan Font**
 
-**2. Properti Tambahan Komponen**
+   Menggunakan beberapa jenis dan ukuran font agar tampilan judul, nama karakter, serta informasi karakter lebih mudah dibaca.
 
-Dua properti tambahan yang diterapkan adalah:
+4. **Border Komponen**
 
-- `setToolTipText()` pada kartu karakter untuk menampilkan informasi karakter ketika kursor diarahkan ke kartu.
-- `setToolTipText()` pada label nama untuk menampilkan informasi role karakter.
+   Mengatur border pada komponen agar tampilan kartu karakter lebih rapi dan konsisten.
 
-Properti tersebut membantu pengguna memperoleh informasi tambahan tanpa memenuhi tampilan utama aplikasi.
+5. **Role-Based Color**
 
-### E. Teknologi
+   Menggunakan method `colorFor()` untuk menentukan warna kartu berdasarkan role karakter.
+
+6. **High-Level Character**
+
+   Memberikan penanda khusus berupa tulisan tebal berwarna emas kepada karakter dengan level minimal 5.
+
+7. **Component Properties**
+
+   Menggunakan `setToolTipText()` pada komponen kartu dan label untuk memberikan informasi tambahan ketika kursor diarahkan ke komponen.
+
+8. **Dynamic Character Data**
+
+   Menampilkan data karakter secara dinamis menggunakan perulangan sehingga daftar karakter dapat ditampilkan berdasarkan data yang tersedia.
+
+9. **Pengaturan Komponen**
+
+   Menggunakan pengaturan ukuran dan tampilan komponen agar antarmuka aplikasi lebih teratur.
+
+### D. Screenshot Hasil Implementasi
+
+#### 1. Tampilan Sebelum Implementasi TP10
+
+Tampilan aplikasi sebelum penerapan perubahan tema dan properti komponen pada Sprint #4.
+
+![Screenshot Sebelum TP10](<Screenshot/output_tp10_sebelum.png - Salin.png>)
+
+#### 2. Tampilan Setelah Implementasi TP10
+
+Tampilan aplikasi setelah penerapan AppTheme, pengaturan warna, font, border, dan properti tambahan komponen.
+
+![Screenshot Sesudah TP10](Screenshot/output_tp10_sesudah.png.png)
+
+### E. Analisis Penerapan MVC
+
+Penerapan konsep Model-View-Controller (MVC) pada aplikasi Character Manager dilakukan dengan memisahkan tanggung jawab setiap bagian aplikasi.
+
+**1. Model**
+
+Model bertanggung jawab mengelola data karakter, termasuk nama, jenis karakter, dan level.
+
+**2. View**
+
+View bertanggung jawab menampilkan antarmuka aplikasi menggunakan Java Swing. Pengaturan tampilan dilakukan melalui class `AppTheme` agar warna, font, dan border dapat dikelola secara terpusat.
+
+**3. Controller**
+
+Controller mengatur alur interaksi antara pengguna, tampilan, dan pengelolaan data karakter.
+
+Dengan pemisahan tersebut, pengembangan aplikasi menjadi lebih terstruktur dan memudahkan pemeliharaan kode.
+
+### F. Kesimpulan
+
+Berdasarkan pengerjaan TP10, aplikasi Character Manager telah menerapkan pengaturan tema melalui class `AppTheme`, penggunaan warna berdasarkan role karakter, pengaturan font dan border, serta properti tambahan pada komponen Swing.
+
+Implementasi tersebut membuat tampilan aplikasi lebih konsisten dan informatif. Selain itu, pemisahan Model, View, dan Controller membantu menjaga struktur program agar lebih mudah dikembangkan.
+
+### G. Dokumentasi Analisis TP10
+
+Dokumen analisis TP10 berisi pembahasan mengenai JavaBeans, properti komponen Swing, pengaturan ukuran komponen, dan penerapan konsep MVC.
+
+**Link Google Docs / Dokumen Analisis TP10:**
+
+[Klik di sini untuk membuka Dokumentasi Analisis TP10](https://1drv.ms/w/c/2131cfafda44bcb4/IQBe7LYcm5ZcQadYf8-xkqaSAQ88HBPRUobSkjbLD-A8A2w?e=vOPHmE)
+
+### H. Teknologi yang Digunakan
 
 - Java
 - Java Swing
 - JavaBeans Properties
+- Object-Oriented Programming (OOP)
 - Model-View-Controller (MVC)
 - Visual Studio Code
-
-### F. Dokumentasi Analisis TP10
-
-Dokumen analisis TP10 yang membahas JavaBeans, properti komponen Swing, pengaturan ukuran komponen, dan penerapan konsep MVC:
-
-**Google Docs:** [https://1drv.ms/w/c/2131cfafda44bcb4/IQBe7LYcm5ZcQadYf8-xkqaSAQ88HBPRUobSkjbLD-A8A2w?e=vOPHmE]
-
