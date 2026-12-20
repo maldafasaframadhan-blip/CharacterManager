@@ -58,7 +58,8 @@ Program berhasil dikompilasi dan dijalankan. Pengujian meliputi:
 - Status hidup karakter.
 - Validasi mana negatif.
 
-Screenshot: `Screenshot/output_tp3.png.png`
+### Screnshoot
+![alt text](Screenshot/output_tp3.png.png)
 
 ### Dokumentasi Analisis TP3
 [Laporan TP3 – Character Manager](https://docs.google.com/document/d/1hNwXGlAxFJk_DH46aXZ7AdhRwSnUk3j8FTLrIsumdxo/edit?usp=sharing)
