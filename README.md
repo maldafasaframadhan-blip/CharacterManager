@@ -62,13 +62,13 @@ Berikut implementasi yang diterapkan dalam aplikasi Character Manager:
 
 Tampilan aplikasi sebelum penerapan perubahan tema dan properti komponen pada Sprint #4.
 
-![Screenshot Sebelum TP10](<Screenshot/output_tp10_sebelum.png - Salin.png>)
+(<Screenshot/output_tp10_sebelum.png - Salin.png>)
 
 #### 2. Tampilan Setelah Implementasi TP10
 
 Tampilan aplikasi setelah penerapan AppTheme, pengaturan warna, font, border, dan properti tambahan komponen.
 
-![Screenshot Sesudah TP10](Screenshot/output_tp10_sesudah.png.png)
+(Screenshot/output_tp10_sesudah.png.png)
 
 ### E. Analisis Penerapan MVC
 
@@ -100,7 +100,7 @@ Dokumen analisis TP10 berisi pembahasan mengenai JavaBeans, properti komponen Sw
 
 **Link Google Docs / Dokumen Analisis TP10:**
 
-[Klik di sini untuk membuka Dokumentasi Analisis TP10](https://1drv.ms/w/c/2131cfafda44bcb4/IQBe7LYcm5ZcQadYf8-xkqaSAQ88HBPRUobSkjbLD-A8A2w?e=vOPHmE)
+https://docs.google.com/document/d/13mdW7u7b_3si55Z6atrqZKpSOm741Zdfv3BH2zh62eU/edit?usp=sharing
 
 ### H. Teknologi yang Digunakan
 
