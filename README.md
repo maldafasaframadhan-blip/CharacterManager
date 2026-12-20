@@ -69,7 +69,7 @@ Pemisahan tanggung jawab tersebut membantu menjaga struktur aplikasi agar lebih 
 
 Dokumen analisis TP14 membahas proses validasi input, pemisahan tanggung jawab View dan Model, penerapan aturan bisnis, serta pengujian aplikasi.
 
-**Google Docs:** https://1drv.ms/w/c/2131cfafda44bcb4/IQCaAHaLRhmJTo-anGYgU6S2ARCGXEzbxmLt3qJMFZcEAWY?e=AaYqlm
+**Google Docs:** https://docs.google.com/document/d/1so49kqxEDbrk5xycN5UGOjiLah8fpLZ0Zog_9TQmjSE/edit?usp=sharing
 
 ### H. Kesimpulan
 
