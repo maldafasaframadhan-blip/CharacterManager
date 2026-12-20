@@ -68,4 +68,4 @@ Layout dan pengaturan tampilan ditempatkan di package `view` karena bagian terse
 
 Dokumen analisis TP12:
 
-[https://1drv.ms/w/c/2131cfafda44bcb4/IQCV-YbfXtg_SqPeQCh7XRgTATVqgZqpldN1NzsTTXTPl9c?e=oUbOuQ]
+https://docs.google.com/document/d/18vJJWQNlUfFfaSQBFXLa_mbPUlCnq5LA2d6ssut32sg/edit?usp=sharing
