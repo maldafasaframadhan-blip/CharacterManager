@@ -62,13 +62,13 @@ Berikut implementasi yang diterapkan dalam aplikasi Character Manager:
 
 Tampilan aplikasi sebelum penerapan perubahan tema dan properti komponen pada Sprint #4.
 
-(<Screenshot/output_tp10_sebelum.png - Salin.png>)
+![alt text](<Screenshot/output_tp10_sebelum.png - Salin.png>)
 
 #### 2. Tampilan Setelah Implementasi TP10
 
 Tampilan aplikasi setelah penerapan AppTheme, pengaturan warna, font, border, dan properti tambahan komponen.
 
-(Screenshot/output_tp10_sesudah.png.png)
+![alt text](Screenshot/output_tp10_sesudah.png.png)
 
 ### E. Analisis Penerapan MVC
 
