@@ -62,4 +62,4 @@ Program berhasil dikompilasi dan dijalankan. Pengujian meliputi:
 ![alt text](Screenshot/output_tp3.png.png)
 
 ### Dokumentasi Analisis TP3
-[Laporan TP3 – Character Manager](https://docs.google.com/document/d/1hNwXGlAxFJk_DH46aXZ7AdhRwSnUk3j8FTLrIsumdxo/edit?usp=sharing)
+(https://docs.google.com/document/d/15CkjR2_R-oT1qMZutyOuFkpQCr4t8wiy-jZX8PVTWmY/edit?usp=sharing)
