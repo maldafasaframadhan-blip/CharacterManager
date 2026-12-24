@@ -57,4 +57,5 @@ Class `CharacterManager` telah dilengkapi dokumentasi Javadoc yang menjelaskan f
 ![alt text](Screenshot/output_tp5_analisis.png.png)
 ![alt text](Screenshot/output_tp5_crud.png.png)
 
-**Link Google Docs:** (https://docs.google.com/document/d/1DNUl1mW9UNjc0GGdZDbO-R_eQQy6s3FHRZ1pnD_Ppyk/edit?usp=sharing)
+**Link Google Docs:** [JAVAVISUAL_TP5_253303621214_MALDAFASAFRAMADHAN]
+[(https://docs.google.com/document/d/1jRPhyd8i9wVFyQeCAjQlprnUkbaF-HzhBxW47QHcuZI/edit?usp=sharing)]
