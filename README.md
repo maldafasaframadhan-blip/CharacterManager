@@ -1,27 +1,33 @@
-﻿## TP14 — Character Manager Sprint #6
-### Form Input, Validasi & Analisis MVC
+﻿# TP14 — Character Manager Sprint #6
+## Form Input, Validasi & Analisis MVC
 
-### A. Deskripsi Proyek
+**Nama:** M Aldafa Saf Ramadhan  
+**NIM:** 253303621214  
+**Kelas:** Pagi A
+
+---
+
+## A. Deskripsi Proyek
 
 Pada TP14, aplikasi Character Manager dikembangkan dengan menambahkan form input karakter, validasi data, serta penerapan prinsip Model-View-Controller (MVC).
 
 Pengembangan ini berfokus pada validasi nama karakter, pemilihan role, pengaturan level, pencegahan nama duplikat, dan pembatasan level khusus untuk karakter MAGE.
 
-### B. Implementasi Fitur
+## B. Implementasi Fitur
 
 Fitur yang diterapkan pada Sprint 6:
 
 1. **CharacterFormPanel** — Panel form untuk memasukkan data karakter.
-2. **JTextField** — Input nama karakter.
-3. **JComboBox** — Pemilihan role karakter.
-4. **JSpinner** — Pengaturan level karakter dari 1 sampai 99.
-5. **Validasi Nama** — Pemeriksaan kelengkapan, panjang, format, dan keunikan nama.
-6. **Inline Validation** — Menampilkan pesan kesalahan pada form dan border merah.
+2. **JTextField** — Digunakan untuk memasukkan nama karakter.
+3. **JComboBox** — Digunakan untuk memilih role karakter berdasarkan enum `CharacterType`.
+4. **JSpinner** — Digunakan untuk mengatur level karakter dari 1 sampai 99.
+5. **Validasi Nama** — Memeriksa nama kosong, panjang maksimal 20 karakter, format nama, dan nama duplikat.
+6. **Inline Validation** — Menampilkan pesan kesalahan langsung pada form dan memberikan border merah pada input nama.
 7. **CharacterManager.isNameTaken()** — Memeriksa apakah nama karakter sudah digunakan.
-8. **Model Validation** — Constructor Character memvalidasi nama, role, dan level.
-9. **Dynamic Refresh** — Daftar karakter diperbarui setelah karakter berhasil ditambahkan.
+8. **Model Validation** — Constructor `Character` memvalidasi nama, role, dan level sesuai aturan bisnis.
+9. **Dynamic Refresh** — `MainWindow` memperbarui daftar karakter setelah menerima pemberitahuan bahwa karakter berhasil ditambahkan.
 
-### C. Mini-Challenge
+## C. Mini-Challenge
 
 Mini-Challenge yang diterapkan:
 
@@ -29,48 +35,61 @@ Mini-Challenge yang diterapkan:
 2. Nama karakter dibatasi maksimal 20 karakter.
 3. Nama karakter tidak boleh mengandung angka atau format yang tidak sesuai.
 
-Validasi batas level MAGE ditempatkan pada Model agar aturan bisnis tetap berlaku meskipun objek dibuat dari bagian aplikasi yang berbeda.
+Validasi batas level MAGE ditempatkan pada Model agar aturan bisnis tetap berlaku meskipun objek karakter dibuat dari bagian aplikasi yang berbeda.
 
-### D. Hasil Pengujian
+## D. Hasil Pengujian
 
 Pengujian dilakukan untuk memastikan validasi input dan aturan bisnis berjalan sesuai ketentuan.
 
-| No. | Skenario Pengujian | Hasil yang Diharapkan |
-|---|---|---|
-| 1 | Nama kosong | Ditolak |
-| 2 | Nama hanya berisi spasi | Ditolak |
-| 3 | Nama lebih dari 20 karakter | Ditolak |
-| 4 | Nama mengandung angka | Ditolak |
-| 5 | Nama duplikat | Ditolak |
-| 6 | MAGE dengan level 61 | Ditolak |
-| 7 | WARRIOR dengan level 1 | Berhasil |
-| 8 | Karakter valid dengan level 10 | Berhasil |
+| No. | Skenario Pengujian | Hasil yang Diharapkan | Hasil Nyata | Catatan dan Tindakan Perbaikan |
+|---|---|---|---|---|
+| 1 | Nama kosong | Ditolak | Isi sesuai pengujian | Jika diterima, perbaiki validasi nama kosong pada View dan Model. |
+| 2 | Nama hanya berisi spasi | Ditolak | Isi sesuai pengujian | Jika diterima, tambahkan pemeriksaan `trim()` dan `isBlank()`. |
+| 3 | Nama lebih dari 20 karakter | Ditolak | Isi sesuai pengujian | Jika diterima, periksa validasi panjang nama maksimal 20 karakter. |
+| 4 | Nama mengandung angka | Ditolak | Isi sesuai pengujian | Jika diterima, periksa pola regex pada validasi nama di View. |
+| 5 | Nama duplikat | Ditolak | Isi sesuai pengujian | Jika diterima, periksa pemanggilan `manager.isNameTaken()`. |
+| 6 | MAGE dengan level 61 | Ditolak | Isi sesuai pengujian | Jika diterima, periksa aturan maksimal level MAGE pada Model. |
+| 7 | WARRIOR dengan level 1 | Berhasil | Isi sesuai pengujian | Jika ditolak, periksa pengaturan level dan proses penambahan karakter. |
+| 8 | Karakter valid dengan level 10 | Berhasil | Isi sesuai pengujian | Jika ditolak, periksa data input, role, level, dan proses penyimpanan. |
 
-### E. Screenshot Pengujian
+**Catatan:** Kolom hasil nyata harus diisi berdasarkan pengujian aplikasi yang benar-benar dilakukan. Apabila hasil nyata berbeda dari hasil yang diharapkan, tuliskan penyebab dan tindakan perbaikannya setelah melakukan pemeriksaan.
 
-**1. Validasi Nama Kosong**
+## E. Screenshot Pengujian
+
+Screenshot berikut merupakan dokumentasi pengujian fitur validasi dan penambahan karakter.
+
+### 1. Validasi Nama Kosong
+
+Menunjukkan pesan kesalahan ketika pengguna mencoba menambahkan karakter tanpa mengisi nama.
+
 ![alt text](Screenshot/tp14-error-nama-kosong.png)
 
-**2. Validasi Nama Duplikat**
+### 2. Validasi Nama Duplikat
+
+Menunjukkan pesan kesalahan ketika pengguna memasukkan nama karakter yang sudah terdaftar.
 
 ![alt text](Screenshot/tp14-error-nama-duplikat.png)
 
-**3. Penambahan Karakter Berhasil**
+### 3. Penambahan Karakter Berhasil
+
+Menunjukkan proses penambahan karakter dengan data valid dan kartu karakter baru yang muncul pada daftar.
 
 ![alt text](Screenshot/tp14-success-tambah-character.png)
 
-### F. Analisis MVC
+## F. Kompromi Sementara dalam Penerapan MVC
 
-Penerapan validasi dibagi berdasarkan tanggung jawab masing-masing bagian MVC. View bertanggung jawab memeriksa input pengguna dan menampilkan pesan kesalahan. Model bertanggung jawab menjaga aturan bisnis, seperti validasi nama, role, dan batas level MAGE. CharacterManager bertanggung jawab mengelola data karakter serta memeriksa nama duplikat.
+Pada Sprint 6, `ActionListener` masih digunakan secara minimal dengan memanggil metode `addCharacter()` langsung dari View ketika tombol ditekan. Selain itu, `CharacterFormPanel` masih memanggil `manager.addCharacter()` secara langsung untuk menyimpan karakter. Cara ini mempermudah implementasi fitur pada tahap awal, tetapi membuat View masih memiliki tanggung jawab terhadap alur proses penambahan data. Pada pengembangan berikutnya, pola MVC dapat disempurnakan dengan menambahkan Controller sebagai penghubung antara View dan Model sehingga View hanya menangani tampilan dan interaksi pengguna.
 
-Pemisahan tanggung jawab tersebut membantu menjaga struktur aplikasi agar lebih terorganisasi dan mudah dikembangkan.
+## G. Dokumentasi Analisis TP14
 
-### G. Dokumentasi Analisis TP14
+Dokumen analisis TP14 membahas proses validasi input, pemisahan tanggung jawab View dan Model, penerapan aturan bisnis, penggunaan komponen Swing, serta kompromi sementara dalam penerapan MVC.
 
-Dokumen analisis TP14 membahas proses validasi input, pemisahan tanggung jawab View dan Model, penerapan aturan bisnis, serta pengujian aplikasi.
+**Google Docs — Bagian D:**
 
-**Google Docs:** https://docs.google.com/document/d/1so49kqxEDbrk5xycN5UGOjiLah8fpLZ0Zog_9TQmjSE/edit?usp=sharing
+https://docs.google.com/document/d/1rrlDJ42pH64tp_PcD0J7LMoqMbq9U-9unxxM-fniDII/edit?usp=sharing
 
-### H. Kesimpulan
+## H. Kesimpulan
 
-Melalui TP14, aplikasi Character Manager berhasil dikembangkan dengan form input dan validasi data. Validasi dilakukan pada View dan Model sesuai tanggung jawab masing-masing. Aplikasi juga menerapkan aturan tambahan berupa batas level MAGE maksimal 60 dan pembatasan panjang nama karakter.
+Melalui TP14, aplikasi Character Manager berhasil dikembangkan dengan form input dan validasi data. Validasi dilakukan pada View dan Model sesuai tanggung jawab masing-masing. Aplikasi juga menerapkan aturan tambahan berupa batas level MAGE maksimal 60, pembatasan panjang nama karakter, validasi format nama, dan pencegahan nama duplikat.
+
+Dengan penerapan tersebut, aplikasi menjadi lebih terstruktur dan memiliki perlindungan terhadap data yang tidak sesuai aturan.
