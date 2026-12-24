@@ -73,7 +73,7 @@ Pada implementasi ini, penanganan interaksi pengguna dilakukan melalui event han
 
 ## 5. Laporan Google Docs
 
-https://docs.google.com/document/d/1cqB-CoeKhp1GMkvfZ8cuVFW082WYn0SHWT-xWb-gcJY/edit?usp=sharing
+https://docs.google.com/document/d/1bdu5RAcyXAxEfzQ5LGQ98l7vPmnc2filePrlTQoK8mQ/edit?usp=sharing
 
 ---
 
